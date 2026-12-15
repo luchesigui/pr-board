@@ -1,0 +1,35 @@
+{
+  "repo": "example/project",
+  "me": "reviewer",
+  "vault": "/absolute/path/to/notes",
+  "base_filter": "is:pr state:open -is:draft -review:approved",
+  "daily_capacity": 4,
+  "max_actionable_prs": 4,
+  "parallel_sessions": 2,
+  "max_new_per_day": 2,
+  "weights": {
+    "recheck": 1,
+    "new_small": 1,
+    "new": 2,
+    "new_big": 3
+  },
+  "size": {
+    "small_max_files": 5,
+    "small_max_lines": 150,
+    "big_min_files": 40,
+    "big_min_lines": 1500
+  },
+  "max_idle_days": 14,
+  "nudge_after_workdays": 3,
+  "stale_after_workdays": 6,
+  "board_port": 8765,
+  "sync_every_seconds": 1800,
+  "tiers": [
+    {
+      "name": "team",
+      "people": {
+        "contributor": "Alex"
+      }
+    }
+  ]
+}
